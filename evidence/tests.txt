@@ -1,0 +1,8 @@
+scheduler cases and 5000 seeded invariant checks passed
+{
+  "policies": 3,
+  "vector_checks": 12,
+  "max_abs_error": 1.53834533722641e-08,
+  "overload": "429 and 504 observed, then recovered"
+}
+EOF drain, invalid token ID, queued expiry, worker loss and readiness tests passed

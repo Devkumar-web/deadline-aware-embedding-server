@@ -1,0 +1,6 @@
+How can I change my password?       tokens=  9 batch=1 width=  9 queue=3.88ms
+Where can I reset my password?      tokens=  9 batch=1 width=  9 queue=2.83ms
+The rabbit carries a pocket watch.  tokens=  9 batch=1 width=  9 queue=2.68ms
+The old clock in the garden struck  tokens=164 batch=2 width=164 queue=15.87ms
+Password / password cosine: 0.796
+Password / rabbit cosine:   0.034
